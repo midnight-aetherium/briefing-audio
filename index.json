@@ -1,0 +1,130 @@
+[
+ {
+  "show": "news",
+  "date": "2027-01-03",
+  "title": "News Desk",
+  "seconds": 369,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2027-01-03.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2027-01-03.vtt"
+ },
+ {
+  "show": "news",
+  "date": "2027-01-02",
+  "title": "News Desk",
+  "seconds": 387,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2027-01-02.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2027-01-02.vtt"
+ },
+ {
+  "show": "market",
+  "date": "2027-01-02",
+  "title": "Market Desk",
+  "seconds": 280,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/market-2027-01-02.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/market-2027-01-02.vtt"
+ },
+ {
+  "show": "news",
+  "date": "2027-01-01",
+  "title": "News Desk",
+  "seconds": 382,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2027-01-01.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2027-01-01.vtt"
+ },
+ {
+  "show": "market",
+  "date": "2027-01-01",
+  "title": "Market Desk",
+  "seconds": 318,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/market-2027-01-01.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/market-2027-01-01.vtt"
+ },
+ {
+  "show": "news",
+  "date": "2026-12-31",
+  "title": "News Desk",
+  "seconds": 409,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-31.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-31.vtt"
+ },
+ {
+  "show": "market",
+  "date": "2026-12-31",
+  "title": "Market Desk",
+  "seconds": 260,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-31.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-31.vtt"
+ },
+ {
+  "show": "news",
+  "date": "2026-12-30",
+  "title": "News Desk",
+  "seconds": 448,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-30.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-30.vtt"
+ },
+ {
+  "show": "market",
+  "date": "2026-12-30",
+  "title": "Market Desk",
+  "seconds": 263,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-30.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-30.vtt"
+ },
+ {
+  "show": "news",
+  "date": "2026-12-29",
+  "title": "News Desk",
+  "seconds": 451,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-29.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-29.vtt"
+ },
+ {
+  "show": "market",
+  "date": "2026-12-29",
+  "title": "Market Desk",
+  "seconds": 261,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-29.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-29.vtt"
+ },
+ {
+  "show": "news",
+  "date": "2026-12-28",
+  "title": "News Desk",
+  "seconds": 489,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-28.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/news-2026-12-28.vtt"
+ },
+ {
+  "show": "market",
+  "date": "2026-12-28",
+  "title": "Market Desk",
+  "seconds": 283,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-28.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/market-2026-12-28.vtt"
+ },
+ {
+  "show": "weekly",
+  "date": "2026-12-27",
+  "title": "Weekly Digest",
+  "seconds": 1000,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/weekly-2026-12-27.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/weekly-2026-12-27.vtt"
+ },
+ {
+  "show": "weekly",
+  "date": "2026-12-20",
+  "title": "Weekly Digest",
+  "seconds": 862,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/weekly-2026-12-20.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/weekly-2026-12-20.vtt"
+ },
+ {
+  "show": "weekly",
+  "date": "2026-12-13",
+  "title": "Weekly Digest",
+  "seconds": 1004,
+  "url": "https://midnight-aetherium.github.io/briefing-audio/weekly-2026-12-13.mp3",
+  "vtt": "https://midnight-aetherium.github.io/briefing-audio/weekly-2026-12-13.vtt"
+ }
+]
